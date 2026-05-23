@@ -1,0 +1,3 @@
+Baixe o dataset no Kaggle e coloque o arquivo CSV nesta pasta com o nome onlinefraud.csv
+
+Link: https://www.kaggle.com/datasets/rupakroy/online-payments-fraud-detection-dataset
